@@ -1,5 +1,5 @@
 http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.png
-
+![](http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.png)
 --------------------Part 1-----------------------------
 * Matrices & linear Algebra Fundamentals 矩阵和线性代数基础
 * Hash Functions, Binary Tree, O(n) 哈希函数，二叉树，
@@ -75,22 +75,28 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Install Pkgs 安装Pkgs
 * --------------------Part 4-----------------------------
 * What is ML?
-* Numerical Var
-* Categorical Var
-* Supervised Learning
-* Unsupervised Learning
-* Concepts, Inputs & Attributes
-* Training & Test Data
-* Classifier
-* Prediction
-* Overfitting
-* Bias & Variance
-* Trees & Classification
-* Classification Rate
-* Decision Trees
-* Naive Bayes Classifiers
-* K-Nearest Neighbor
-* Logistic Regression
-* Ranking
-* Linear Regression
-* Perceptron
+* Numerical Var 数值变量
+* Categorical Var 分类变量
+* Supervised Learning 监督学习
+* Unsupervised Learning 无监督学习
+* Concepts, Inputs & Attributes 概念，输入和属性
+* Training & Test Data 训练和测试数据
+* Classifier 分类
+* Prediction 预测
+* Overfitting 过度拟合
+* Bias & Variance 偏见与差异
+* Trees & Classification 树木和分类
+* Classification Rate 分类率
+* Decision Trees 决策树
+* Naive Bayes Classifiers 朴素贝叶斯分类器
+* K-Nearest Neighbor K-最近邻
+* Logistic Regression Logistic回归
+* Ranking 排行
+* Linear Regression 线性回归
+* Perceptron  感知机
+* Hierarchical Clustering 分层聚类
+* K-means Clustering K均值聚类
+* Neural Networks 神经网络
+* Sentiment Analysis 情绪分析
+* Collaborative Filtering 协作过滤
+* Tagging 标记
