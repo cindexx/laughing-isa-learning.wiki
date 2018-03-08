@@ -117,7 +117,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Scribe, Chukwa For Weblog 抄写员，Chukwa的博客
 * Using Mahout 使用Mahout
 * Zookeeper Avro
-* Stom:Hadoop Realtime
+* Storm:Hadoop Realtime 风暴:Hadoop实时
 * Rhadoop, RHIPE 拉多普,RHIPE 
 * rmr
 * Cassandra 卡桑德拉
