@@ -100,3 +100,25 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Sentiment Analysis 情绪分析
 * Collaborative Filtering 协作过滤
 * Tagging 标记
+
+--------------------Part 7-----------------------------
+Map Reduce Fundamentals 地图减少基础
+Hadoop Components Hadoop组件
+HDFS (Hadoop Distributed File System) 分布式文件系统
+Data Replication Principles 数据复制原则
+Setup Hadoop (IBM/Cloudera/HortonWorks) 安装Hadoop
+Name & Data Nodes 名称和数据节点
+Job & Task Tracker 工作和任务跟踪
+M/R Programming M / R编程
+Sqoop:Loading Data in HDFS Sqoop：在HDFS中加载数据
+Flume, Scribe: For Unstruct Data Flume，Scribe：用于Unstruct数据
+SQL with Pig
+DWH (Data Ware House) with Hive  数字库与蜂巢
+Scribe, Chukwa For Weblog 抄写员，Chukwa的博客
+Using Mahout 使用Mahout
+Zookeeper Avro
+Stom:Hadoop Realtime
+Rhadoop, RHIPE 拉多普,RHIPE 
+rmr
+Cassandra 卡桑德拉
+MongoDB, Neo4j
