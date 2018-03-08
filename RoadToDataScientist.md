@@ -1,6 +1,6 @@
 http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.png
 ![](http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.png)
---------------------Part 1-----------------------------
+--------------------Part 1 Fundamentals-----------------------------
 * Matrices & linear Algebra Fundamentals 矩阵和线性代数基础
 * Hash Functions, Binary Tree, O(n) 哈希函数，二叉树，
 * Relational Algebra, DB Basics
@@ -20,7 +20,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Vendor Landscape 供应商景观
 * Env Setup 环境设置
 
---------------------Part 2-----------------------------
+--------------------Part 2 Statistics-----------------------------
 
 * Pick a Dataset (UCI Repo) 选择数据集
 * Descriptive Statistics (mean, median, range, SD, Var) 描述性统计（平均数，中位数，范围，standard deviation标准偏差，Var风险值）
@@ -51,7 +51,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Least Fit 最适合
 * Euclidean Distance 欧几里德距离
 
---------------------Part 3-----------------------------
+--------------------Part 3 Programming-----------------------------
 
 * Python Basics Python基础知识
 * Working in Excel
@@ -73,7 +73,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Functions 功能
 * Factor Analysis 因子分析
 * Install Pkgs 安装Pkgs
-* --------------------Part 4-----------------------------
+* --------------------Part 4 Machine Learning-----------------------------
 * What is ML?
 * Numerical Var 数值变量
 * Categorical Var 分类变量
@@ -101,24 +101,24 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Collaborative Filtering 协作过滤
 * Tagging 标记
 
---------------------Part 7-----------------------------
-Map Reduce Fundamentals 地图减少基础
-Hadoop Components Hadoop组件
-HDFS (Hadoop Distributed File System) 分布式文件系统
-Data Replication Principles 数据复制原则
-Setup Hadoop (IBM/Cloudera/HortonWorks) 安装Hadoop
-Name & Data Nodes 名称和数据节点
-Job & Task Tracker 工作和任务跟踪
-M/R Programming M / R编程
-Sqoop:Loading Data in HDFS Sqoop：在HDFS中加载数据
-Flume, Scribe: For Unstruct Data Flume，Scribe：用于Unstruct数据
-SQL with Pig
-DWH (Data Ware House) with Hive  数字库与蜂巢
-Scribe, Chukwa For Weblog 抄写员，Chukwa的博客
-Using Mahout 使用Mahout
-Zookeeper Avro
-Stom:Hadoop Realtime
-Rhadoop, RHIPE 拉多普,RHIPE 
-rmr
-Cassandra 卡桑德拉
-MongoDB, Neo4j
+--------------------Part 7 Big data-----------------------------
+* Map Reduce Fundamentals 地图减少基础
+* Hadoop Components Hadoop组件
+* HDFS (Hadoop Distributed File System) 分布式文件系统
+* Data Replication Principles 数据复制原则
+* Setup Hadoop (IBM/Cloudera/HortonWorks) 安装Hadoop
+* Name & Data Nodes 名称和数据节点
+* Job & Task Tracker 工作和任务跟踪
+* M/R Programming M / R编程
+* Sqoop:Loading Data in HDFS Sqoop：在HDFS中加载数据
+* Flume, Scribe: For Unstruct Data Flume，Scribe：用于Unstruct数据
+* SQL with Pig
+* DWH (Data Ware House) with Hive  数字库与蜂巢
+* Scribe, Chukwa For Weblog 抄写员，Chukwa的博客
+* Using Mahout 使用Mahout
+* Zookeeper Avro
+* Stom:Hadoop Realtime
+* Rhadoop, RHIPE 拉多普,RHIPE 
+* rmr
+* Cassandra 卡桑德拉
+* MongoDB, Neo4j
