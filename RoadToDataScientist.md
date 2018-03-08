@@ -122,3 +122,5 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * rmr
 * Cassandra 卡桑德拉
 * MongoDB, Neo4j
+
+ref to [Hadoop家族学习路线图](http://blog.fens.me/hadoop-family-roadmap/) 
