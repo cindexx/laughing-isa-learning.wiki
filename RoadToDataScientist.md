@@ -109,18 +109,19 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Setup Hadoop (IBM/Cloudera/HortonWorks) 安装Hadoop
 * Name & Data Nodes 名称和数据节点
 * Job & Task Tracker 工作和任务跟踪
-* M/R Programming M / R编程
+* M/R Programming M/R编程
 * Sqoop:Loading Data in HDFS Sqoop：在HDFS中加载数据
 * Flume, Scribe: For Unstruct Data Flume，Scribe：用于Unstruct数据
-* SQL with Pig
-* DWH (Data Ware House) with Hive  数字库与蜂巢
-* Scribe, Chukwa For Weblog 抄写员，Chukwa的博客
-* Using Mahout 使用Mahout
-* Zookeeper Avro
+* SQL with Pig 用于并行计算的高级数据流语言和执行框架。
+* DWH (Data Ware House) with Hive  数字库与提供数据汇总和即时查询的数据仓库基础架构。
+* Scribe, Chukwa For Weblog 管理大型分布式系统的数据收集系统
+* Using Mahout 使用可扩展的机器学习和数据挖掘库
+* Zookeeper 分布式应用程序的高性能协调服务
+* Avro 数据序列化系统
 * Storm:Hadoop Realtime 风暴:Hadoop实时
 * Rhadoop, RHIPE 拉多普,RHIPE 
 * rmr
-* Cassandra 卡桑德拉
+* Cassandra 无单点故障的可扩展多主数据库
 * MongoDB, Neo4j
 
 ref to [Hadoop家族学习路线图](http://blog.fens.me/hadoop-family-roadmap/) 
