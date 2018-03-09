@@ -120,7 +120,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Avro 数据序列化系统
 * Storm:Hadoop Realtime 风暴:Hadoop实时
 * Rhadoop, RHIPE 拉多普,RHIPE 
-* rmr
+* rmr （Root Mean Square Residual）平均方根残值 or 静息代谢率 (resting metabolic rate)
 * Cassandra 无单点故障的可扩展多主数据库
 * MongoDB, Neo4j
 
