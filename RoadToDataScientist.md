@@ -101,6 +101,23 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Collaborative Filtering 协作过滤
 * Tagging 标记
 
+--------------------Part 7 TextMining/NLP-----------------------------
+* Corpus 文集
+* Named Entity Recognition 命名实体识别
+* Text Analysis 文本分析
+* UIMA
+* Term Document Matrix 术语文档矩阵
+* Term Frequency & Weight 术语频率和重量
+* Support Vector Machines 支持向量机
+* Association Rules 关联规则
+* Market Based Analysis 基于市场的分析
+* Feature Extraction 特征提取
+* Using Mahout
+* Using Weka
+* Using NLTK
+* Classify Text 分类文本
+* Vocabulary Mapping 词汇映射
+
 --------------------Part 7 Big data-----------------------------
 * Map Reduce Fundamentals Map（映射）和Reduce（化简）
 * Hadoop Components Hadoop组件
