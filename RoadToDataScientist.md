@@ -101,7 +101,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Collaborative Filtering 协作过滤
 * Tagging 标记
 
---------------------Part 7 TextMining/NLP-----------------------------
+--------------------Part 5 TextMining/NLP-----------------------------
 * Corpus 文集
 * Named Entity Recognition 命名实体识别
 * Text Analysis 文本分析
