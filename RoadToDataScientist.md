@@ -119,7 +119,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Vocabulary Mapping 词汇映射
 
 --------------------Part 7 Big data-----------------------------
-* Map Reduce Fundamentals Map（映射）和Reduce（化简）
+* Map Reduce Fundamentals Map（映射）和Reduce（化简）-->Spark
 * Hadoop Components Hadoop组件
 * HDFS (Hadoop Distributed File System) 分布式文件系统
 * Data Replication Principles 数据复制原则
