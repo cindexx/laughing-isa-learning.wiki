@@ -12,7 +12,7 @@ http://nirvacana.com/thoughts/wp-content/uploads/2018/01/RoadToDataScientist1.pn
 * Sharding 拆分
 * OLAP On-Line Analytical Processing 联机分析技术
 * Multidimension Data Model 多维数据模型
-* ETL Extract Transform and Load 提取转换加载
+* ETL Extract Transform and Load 数据进行提取/转化/加载
 * Reporting Vs Bi Vs Analytics 报告与商业智能与分析
 * JSON & XML-->OK
 * NoSQL Not Only Structured Query Language 非关系型的数据库--->Mango Redis-->OK
