@@ -1,6 +1,7 @@
 1.Python
 
 * 网页爬虫: [scrapy](http://scrapy.org/)
+ <br>[教程](http://cuiqingcai.com/3472.html)的源码: https://github.com/thsheep/dingdian
 
 * 数据挖掘:
  <br>[pandas](http://pandas.pydata.org/)：模拟R，进行数据浏览与预处理。pandas也有绘图功能。
