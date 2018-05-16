@@ -25,3 +25,5 @@
 
 * 交互式环境： 
 <br>ipython notebook:jupyter
+
+Ref to : Tutorials [Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic#tutorials)
