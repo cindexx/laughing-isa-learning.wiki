@@ -7,3 +7,5 @@ Welcome to the laughing-learning wiki!
 [Solr Road map](https://github.com/cindexx/laughing-isa-learning/wiki/Solr-Road-map)
 
 [Python-Data-Mining](https://github.com/cindexx/laughing-isa-learning/wiki/Python-Data-Mining)
+
+[算法](https://github.com/cindexx/laughing-isa-learning/wiki/%E7%AE%97%E6%B3%95)
