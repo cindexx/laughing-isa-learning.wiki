@@ -27,3 +27,9 @@
 <br>ipython notebook:jupyter
 
 Ref to : Tutorials [Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic#tutorials)
+
+sample:
+https://blog.csdn.net/u013691510/article/details/43199085
+https://github.com/WuWei-Beijing/Kaggle-101
+https://blog.csdn.net/han_xiaoyang/article/details/49797143
+https://github.com/HanXiaoyang/Kaggle_Titanic
