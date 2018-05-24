@@ -33,3 +33,4 @@ sample:
 * https://github.com/WuWei-Beijing/Kaggle-101
 * https://blog.csdn.net/han_xiaoyang/article/details/49797143
 * https://github.com/HanXiaoyang/Kaggle_Titanic
+* [How to score 0.8134 in Titanic Kaggle Challenge](https://ahmedbesbes.com/how-to-score-08134-in-titanic-kaggle-challenge.html)
