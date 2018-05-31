@@ -13,7 +13,7 @@
  <br>[scipy](http://www.scipy.org/)：高效的科学计算。
  <br>[matplotlib](http://matplotlib.org/)：非常方便的数据可视化工具。
   咋一看Matplotlib与matlib有点像，要搞清楚二者的关系是什么，这样学习起来才会比较轻松。
- <br>[seaborn](http://seaborn.pydata.org/)：非常漂亮的可视化工具。
+ <br>[seaborn](http://seaborn.pydata.org/)：非常漂亮的可视化工具。中文：https://zhuanlan.zhihu.com/p/27435863
 
 
 * 机器学习: 
