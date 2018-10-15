@@ -1,1 +1,1 @@
-[lambda](bbb)
+[lambda](https://github.com/cindexx/laughing-isa-learning/wiki/lambda)
