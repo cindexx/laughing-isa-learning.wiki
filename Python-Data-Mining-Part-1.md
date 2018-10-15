@@ -1,5 +1,6 @@
 # Python Data Mining Part 1
 
+* Python Learning
 * 网页爬虫: [scrapy](http://scrapy.org/)
  <br>[教程](http://cuiqingcai.com/3472.html)的源码: https://github.com/thsheep/dingdian
 
