@@ -3,7 +3,7 @@
     Method method = obj.getClass().getMethod("methodName", param1.class, param2.class, ...);
     Object result = method.invoke(obj, arg1, arg2, ...);
 
-
+Sample:
     public static String genNum(Object model, int seq) {
         String num = "";
         String scode = null;
