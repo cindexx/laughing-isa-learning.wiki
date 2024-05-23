@@ -4,6 +4,7 @@
     Object result = method.invoke(obj, arg1, arg2, ...);
 
 Sample:
+
     public static String genNum(Object model, int seq) {
         String num = "";
         String scode = null;
