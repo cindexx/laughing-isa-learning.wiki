@@ -1,3 +1,5 @@
+[lambda](https://github.com/cindexx/laughing-isa-learning/wiki/lambda)
+
 ### Java的反射机制来调用对象的方法
 
     Method method = obj.getClass().getMethod("methodName", param1.class, param2.class, ...);
