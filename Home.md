@@ -9,3 +9,5 @@ Welcome to the laughing-learning wiki!
 [Python-Data-Mining](https://github.com/cindexx/laughing-isa-learning/wiki/Python-Data-Mining-Part-1)
 
 [算法](https://github.com/cindexx/laughing-isa-learning/wiki/%E7%AE%97%E6%B3%95)
+
+[Java]（https://github.com/cindexx/laughing-isa-learning/wiki/Java-Learning）
