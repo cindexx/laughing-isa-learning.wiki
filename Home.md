@@ -11,3 +11,5 @@ Welcome to the laughing-learning wiki!
 [算法](https://github.com/cindexx/laughing-isa-learning/wiki/%E7%AE%97%E6%B3%95)
 
 [Java](https://github.com/cindexx/laughing-isa-learning/wiki/Java-Learning)
+
+[EARS](https://github.com/cindexx/laughing-isa-learning/wiki/EARS)
