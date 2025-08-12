@@ -12,4 +12,6 @@ Welcome to the laughing-learning wiki!
 
 [Java](https://github.com/cindexx/laughing-isa-learning/wiki/Java-Learning)
 
+[Specification](https://github.com/cindexx/laughing-isa-learning/wiki/Specification)
+
 [EARS](https://github.com/cindexx/laughing-isa-learning/wiki/EARS)
